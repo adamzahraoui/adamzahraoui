@@ -225,7 +225,7 @@ function contributionsCard() {
     if (pulsePaths) {
       const pulseStart = 4.85 + 1.65 * week / Math.max(1, lastWeek);
       const pulse = card.animate('pulse', pulseStart, pulseStart + 0.18);
-      card.tubes.push({ fill: `<path class="pulse ${pulse}" d="${pulsePaths}" fill="var(--core)"/>` });
+      card.tubes.push({ fill: `<path class="pulse ${pulse}" d="${pulsePaths}" fill="var(--accent)"/>` });
     }
   }
   for (const [label, row] of [['Mon', 1], ['Wed', 3], ['Fri', 5]]) {

@@ -36,8 +36,14 @@ export function textWidth(text, size, style = 'heading') {
 }
 
 const colors = {
-  dark: { bg: '#0B0710', edge: '#24131E', tube: '#FF2E9A', soft: '#FF8CC6', core: '#FFE1F0', text: '#F7E8F0', muted: '#BA9EAE', faint: '#2E1A27' },
-  light: { bg: '#FFF8FB', edge: '#F0D9E5', tube: '#D4006E', soft: '#E24C98', core: '#D4006E', text: '#1E0E17', muted: '#7A6070', faint: '#F1DCE7' },
+  dark: {
+    bg: '#050A14', edge: '#102541', tube: '#008CFF', accent: '#00D4FF',
+    soft: '#70CFFF', core: '#DDF6FF', text: '#F0F7FF', muted: '#8DAAC8', faint: '#122B46',
+  },
+  light: {
+    bg: '#F5FAFF', edge: '#D6E8FA', tube: '#0066CC', accent: '#0086B3',
+    soft: 'var(--accent)', text: '#071B33', muted: '#486584', faint: '#DCEBFA',
+  },
 };
 
 export function roundRect(x, y, width, height, radius) {
@@ -165,7 +171,7 @@ export class Card {
       const subset = await subsetFont(source, [...characters].sort().join(''), { ...options, targetFormat: 'woff2' });
       return `@font-face{font-family:${style};src:url(data:font/woff2;base64,${subset.toString('base64')}) format('woff2')}.${style}{font-family:${style},${style === 'mono' ? 'monospace' : 'sans-serif'}}`;
     }));
-    const filter = dark ? `<filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="${width}" height="${height}" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>` : '';
+    const filter = dark ? `<filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="${width}" height="${height}" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2" result="blur"/><feFlood flood-color="${colors.dark.accent}" flood-opacity=".4" result="cyan"/><feComposite in="cyan" in2="blur" operator="in" result="halo"/><feMerge><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>` : '';
     const palette = Object.entries(colors[theme]).map(([key, value]) => `--${key}:${value}`).join(';');
     const animations = this.animationStyles();
     const fills = this.tubes.map(tube => tube.fill ?? '').join('\n');

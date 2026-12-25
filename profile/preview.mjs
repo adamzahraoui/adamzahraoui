@@ -8,8 +8,8 @@ const styles = `
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    background: #161218;
-    color: #f7e8f0;
+    background: #0b1220;
+    color: #f0f6fc;
     font: 16px/1.5 system-ui, sans-serif;
   }
   header { padding: 24px clamp(18px, 4vw, 48px); }
