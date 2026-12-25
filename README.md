@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats. Sample data. Commits 412, PRs 38, Issues 17, Stars 56, Repos 24, Followers 12. Commits, PRs and issues cover the past year."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by bytes in owned public repositories, excluding forks. Sample data. TypeScript 45.0%, C 27.0%, JavaScript 13.0%, CSS 8.0%, Shell 5.0%, Other 2.0%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats. Commits 444, PRs 45, Issues 3, Stars 32, Repos 22, Followers 71. Commits, PRs and issues cover the past year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by bytes in owned public repositories, excluding forks. TypeScript 54.9%, C 32.2%, JavaScript 4.6%, PLpgSQL 2.4%, HTML 1.3%, Other 4.6%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img src="profile/cards/contributions-dark.svg" width="100%" alt="Contributions. Sample data. 1,020 over the past year. Current streak 3 days, Dec 23 – Dec 25. Longest streak 5 days, Jul 27 – Jul 31."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img src="profile/cards/contributions-dark.svg" width="100%" alt="Contributions. 581 over the past year. Current streak 2 days, Dec 24 – Dec 25. Longest streak 17 days, Dec 6 – Dec 22."></picture>
 </p>
 
 <p align="center">
