@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 78" width="300" height="78" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<defs><filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="78" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>
+:root{--bg:#0B0710;--edge:#24131E;--tube:#FF2E9A;--soft:#FF8CC6;--core:#FFE1F0;--text:#F7E8F0;--muted:#BA9EAE;--faint:#2E1A27}
+@font-face{font-family:heading;src:url(data:font/woff2;base64,d09GMgABAAAAAAQMABAAAAAACFQAAAOvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgRIcWgZgP1NUQVRMAFwRCAqDdIMOCxQAATYCJAMkBCAFhGAHIAwHG8QGUVRQdpD9PIyNWYdPVtYSaXXt/E29iFQ6WAyXHEcUrKGz95+kTGSrgHVjqwmFrqpG5dC2nuB/XNtvJBJ00hJmUczbqeydaKqURIiU8Fv/Q2vzHvxuJpJQr+Z5UT1hcSL2MNOkCXxd40La+h8AtrBly9kvVX4HVF2JQygUxoKRrcWfhvjPK4banAOJsGjUx2PMa+IRimAcOIDdglr+jwVDACVigAgGmWOV2rM6PFDuOh9QlNNC1wlyTfYoyiKIVhkgBigLtNijq9EyzO6TyWiUVl/Y752yq6RhGtHXr8U4a+ySySI5c9sTMGhJjeVdJtdBtDgr9DMRRo82/+qnn6/e1i3cuSYfrPKbURzRPX70tEU/B9GG/i+jPYI/M+Qx1LB6gRkaEQM0GKOwRPVLgYYx/Ze0ACO5EvAWLihjtBqlMhkEQWW88xAKmAq0q3WYA5BhBii9DjqQ6Uy060grEnQvXVixaJbOF7h8eMdwMBCMwhA8wEtAC4hcD6TtzclKL4QkI5CQh8iIZD81EWic8Tg2/v6OXE/XuQhDJKiFh1Gt6/EUw8bXj2+g88oHwJj/2tFoJBYDEpb8b6H/8mAFQ2NR+gEjGl/ev4DO10MbhoCZjEhKZQIk6JDaALVqEA816CDQnRUktue28eoQEFT4Lg6cX1RhcoE/JLIx2wes1vZ+K5NX6v3wQ/2fj45CGXVeXUPsr/qwNmSWPE1NFlT/chqLmti/YAPSDzB5/VYbt6+PpVV3Mpi91vIeNMSpy+3YDmVOryhTClstufiReMHrPCurkooDrm5ofmhOlzyfHEWNF51fPI2fXQYeufiNiELmBrzkUaigMiv97MyoXH+spvaUgPnIxvv2fhlT9A4vXgMEZdelQcMVW37wbUDTfIZ3/wr88H4Db6R53dc6lvlDrwLhOd5ct8wzsI5dtH9g3XI4I1svIQmoWGcTmWC7Xqe4qwuCgRYCNxg4xDONtANj53lmUcxIURnmKzX2+FJrhZvUY5KL2V7LbMgJQyyhGGQWjTfEOH6SPKg9OQzLKcDGo7YCPItOdAI8dhrfdJKAFqZkOhUDUx6RlsYIuJPZKjcDFknDKZWpQjXF87zey+PTAYpYZZkVVliJOE/4QqTZ62Xa7Lijk63+QlZTu02+OAccKW/blaV3V9hshjM5Tl4PwBM8wCCXdIM6IxSkgMfvLoDcCzh8Pcstd4mufquQoOkcYGs5zkbpBCFfwxkph6w12aCiYZTtrqur/EiBdDvpLgAAAA==) format('woff2')}.heading{font-family:heading,sans-serif}
+
+.tube{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:0}
+.pulse{opacity:0}
+.a0{animation:a0 10s linear infinite}@keyframes a0{0%,0.19%{opacity:0;stroke-dashoffset:1}0.2%{opacity:1;stroke-dashoffset:1}7.9%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+.a1{animation:a1 10s linear infinite}@keyframes a1{0%,5.09%{opacity:0;stroke-dashoffset:1}5.1%{opacity:1;stroke-dashoffset:1}12%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+.a2{animation:a2 10s linear infinite}@keyframes a2{0%,8.4%{opacity:0}12.9%,90%{opacity:1}95%,100%{opacity:0}}
+.a3{animation:a3 10s linear infinite}@keyframes a3{0%,9.39%{opacity:0;stroke-dashoffset:1}9.4%{opacity:1;stroke-dashoffset:1}15.2%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}
+</style>
+<rect x="3" y="3" width="294" height="72" rx="18" fill="var(--bg)" stroke="var(--edge)" stroke-width="2"/>
+<g filter="url(#glow)">
+
+
+
+<g opacity="1"><path class="tube a0" d="M21 5H279Q295 5 295 21V57Q295 73 279 73H21Q5 73 5 57V21Q5 5 21 5Z" pathLength="1" stroke="var(--tube)" stroke-width="2.1"/></g>
+<g opacity="1"><path class="tube a1" d="M2 2h20v20H2ZM7 10v7m0-10h.01M11 17v-7m0 3c0-4 6-4 6 0v4" transform="translate(24 24) scale(1.2083333333333333)" pathLength="1" stroke="var(--tube)" stroke-width="1.6552"/></g>
+<g opacity="1"><path class="tube a3" d="M5 19 19 5m-9 0h9v9" transform="translate(252 29) scale(0.8333333333333334)" pathLength="1" stroke="var(--tube)" stroke-width="2.4"/></g>
+<g opacity="1"><path class="tube a0" d="M21 5H279Q295 5 295 21V57Q295 73 279 73H21Q5 73 5 57V21Q5 5 21 5Z" pathLength="1" stroke="var(--core)" stroke-width="0.756"/></g>
+<g opacity="1"><path class="tube a1" d="M2 2h20v20H2ZM7 10v7m0-10h.01M11 17v-7m0 3c0-4 6-4 6 0v4" transform="translate(24 24) scale(1.2083333333333333)" pathLength="1" stroke="var(--core)" stroke-width="0.5959"/></g>
+<g opacity="1"><path class="tube a3" d="M5 19 19 5m-9 0h9v9" transform="translate(252 29) scale(0.8333333333333334)" pathLength="1" stroke="var(--core)" stroke-width="0.864"/></g>
+</g>
+<g class="a2"><text class="heading" x="66" y="49" fill="var(--text)" text-anchor="start" font-size="27">LinkedIn</text></g>
+</svg>

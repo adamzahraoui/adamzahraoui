@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 78" width="300" height="78" role="img" aria-label="Email">
+<title>Email</title>
+<defs><filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="78" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>
+:root{--bg:#0B0710;--edge:#24131E;--tube:#FF2E9A;--soft:#FF8CC6;--core:#FFE1F0;--text:#F7E8F0;--muted:#BA9EAE;--faint:#2E1A27}
+@font-face{font-family:heading;src:url(data:font/woff2;base64,d09GMgABAAAAAAPMABAAAAAAB+gAAANwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbcBxaBmA/U1RBVEwATBEICoNIgnQLEAABNgIkAxwEIAWEYAcgDAcbcAZRVFAukv1IsG3VrCHSMjm4iEvvGCgJ4UJ4Y7Hi+e8P89z3t3Ta8YxnIhQsFbz7iqR00ASwkob4+486831ZDljp+QAQhqWESRlp5J3o2JqwtPQhU+d9SyKSgbcb+mK1fYjLjYObaWNpga3DRKLEE2+LhVk0f02zf3xatAfo0wNOggd8ewDIvGXUsscYe/SYIj0yJ73KHAELAIUQDUJgxlsktrs5vZB3Q3ONPBzoDoFcB6lGXRAQHKNDdBh7HOxwRTgAghDCyAjQMAwEzETLRJGkEHL2OBIKUId3htwYLpkjMO7fjUh4WdQPMtQfMwJuezf5F+kXU0fmHe5f9ugvh2qjbgyDPbzaHb0A1IrtB2yREKIjgTUGtrGNn8eYgM15nGMglzmV2BFjjZMwLE6AgICKnW4IBRpYkxBY4+LBjA7D5KCA6g4CkXfY/9wmt9qtQgQAgvp/KmAMWIEpuAcfAAYAgmEYQovIFadEaJ2QVRgwTkI1xuu3D9OUF2QKHbb7tGI8uhNQlk+Z+wvTs2fA5F1CYOnR5fjjux2VnTef1plO7DlAZHx6tuYfayOBZlnw7grPrRF7HtwRpmch9JhnYIo0Zf3u7Yrx5N74B8UHwmfMNtVPrV+5YAbuC9e3aZ9D4sPzGvwnqGXedmqEm8uIr7mynOs0oQnZgz6F+QPeCQWJHy0jzTzbt912d///7631ds2wMIw4rH8t23okVKuPXKzsBVLrxq8ev6pOXa2WddKern6KNHWSUqB1lK96RRcGJPFx7zxjCv38K9I7VhfYLvQ+ZeG0ZswtOpBJtwYAIAAMmV9bLvxvU5O/6pr0CQDe/HU+BABv49MsXHDvX1pj5ykYYYDAlz2ivcOd3BoRZovHZURRHUNxNSISe2nCtOUFCIylJ1WweQvLSWigB3zGM4C4hwFj5gtIsrXAhZsMMke9kkaoeBkBC8FAUHiCHQNb1JFUrneigBOGQml7OUoC3IWRrn496Qv4crGvAIjEcnMpLgZKxlNAAQuG5BupFIgUJCr1EUhlgKERkUKFCxeR0Z40JWIcfUxJypxd7M0uKR1qgxcuGVYjfdsnIoV77+6qxQIkYXS5lPET4PIdW8h5I5U5/inTclZmKkyYPqDfqsCMdTGUiTKKBphCZqRawwpMYF6PxLS6NBT8yv8ZLZ8HAAAA) format('woff2')}.heading{font-family:heading,sans-serif}
+
+.tube{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:0}
+.pulse{opacity:0}
+.a0{animation:a0 10s linear infinite}@keyframes a0{0%,0.19%{opacity:0;stroke-dashoffset:1}0.2%{opacity:1;stroke-dashoffset:1}7.9%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+.a1{animation:a1 10s linear infinite}@keyframes a1{0%,5.09%{opacity:0;stroke-dashoffset:1}5.1%{opacity:1;stroke-dashoffset:1}12%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+.a2{animation:a2 10s linear infinite}@keyframes a2{0%,8.4%{opacity:0}12.9%,90%{opacity:1}95%,100%{opacity:0}}
+.a3{animation:a3 10s linear infinite}@keyframes a3{0%,9.39%{opacity:0;stroke-dashoffset:1}9.4%{opacity:1;stroke-dashoffset:1}15.2%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}
+</style>
+<rect x="3" y="3" width="294" height="72" rx="18" fill="var(--bg)" stroke="var(--edge)" stroke-width="2"/>
+<g filter="url(#glow)">
+
+
+
+<g opacity="1"><path class="tube a0" d="M21 5H279Q295 5 295 21V57Q295 73 279 73H21Q5 73 5 57V21Q5 5 21 5Z" pathLength="1" stroke="var(--tube)" stroke-width="2.1"/></g>
+<g opacity="1"><path class="tube a1" d="M2 5h20v14H2ZM2 5l10 8 10-8" transform="translate(24 24) scale(1.2083333333333333)" pathLength="1" stroke="var(--tube)" stroke-width="1.6552"/></g>
+<g opacity="1"><path class="tube a3" d="M5 19 19 5m-9 0h9v9" transform="translate(252 29) scale(0.8333333333333334)" pathLength="1" stroke="var(--tube)" stroke-width="2.4"/></g>
+<g opacity="1"><path class="tube a0" d="M21 5H279Q295 5 295 21V57Q295 73 279 73H21Q5 73 5 57V21Q5 5 21 5Z" pathLength="1" stroke="var(--core)" stroke-width="0.756"/></g>
+<g opacity="1"><path class="tube a1" d="M2 5h20v14H2ZM2 5l10 8 10-8" transform="translate(24 24) scale(1.2083333333333333)" pathLength="1" stroke="var(--core)" stroke-width="0.5959"/></g>
+<g opacity="1"><path class="tube a3" d="M5 19 19 5m-9 0h9v9" transform="translate(252 29) scale(0.8333333333333334)" pathLength="1" stroke="var(--core)" stroke-width="0.864"/></g>
+</g>
+<g class="a2"><text class="heading" x="66" y="49" fill="var(--text)" text-anchor="start" font-size="27">Email</text></g>
+</svg>

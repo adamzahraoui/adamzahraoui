@@ -1,0 +1,34 @@
+{
+  "username": "adamzahraoui",
+  "name": "AKIRA",
+  "fullName": "Adam Zahraoui",
+  "role": "Full Stack & DevOps Student",
+  "location": "Morocco",
+  "portrait": "portrait.jpg",
+  "about": [
+    { "when": "Now", "what": "Building Zahraoui Cover, an insurance platform for Morocco" },
+    { "when": "Now", "what": "Building Akidoro, a privacy-first focus timer and workspace" },
+    { "when": "School", "what": "Studying at 1337 School (UM6P), part of the 42 Network" },
+    { "when": "Earlier", "what": "Built a Unix shell and a raycasting engine in C" }
+  ],
+  "stack": [
+    ["React", "react"], ["TypeScript", "typescript"], ["JavaScript", "javascript"],
+    ["Next.js", "nextdotjs"], ["Node.js", "nodedotjs"], ["Express", "express"],
+    ["PostgreSQL", "postgresql"], ["Prisma", "prisma"],
+    ["C", "c"], ["C++", "cplusplus"], ["Linux", "linux"], ["Bash", "gnubash"],
+    ["Docker", "docker"], ["NGINX", "nginx"], ["Git", "git"], ["Tailwind CSS", "tailwindcss"]
+  ],
+  "projects": [
+    { "name": "Zahraoui Cover", "url": "https://github.com/adamzahraoui/zahraoui-cover", "description": "An insurance catalogue and quote flow, with a back office for agencies in Morocco.", "language": "TypeScript" },
+    { "name": "Akidoro", "url": "https://github.com/adamzahraoui/Akidoro", "description": "A privacy-first focus timer with notes, tasks and whiteboards stored in your browser.", "language": "TypeScript" },
+    { "name": "Inception", "url": "https://github.com/adamzahraoui/42-Inception", "description": "A WordPress stack with NGINX, PHP-FPM and MariaDB, managed through Docker Compose.", "language": "Dockerfile" },
+    { "name": "Cub3D", "url": "https://github.com/adamzahraoui/42-cub3d", "description": "A small 3D raycasting engine written in C with MiniLibX.", "language": "C" }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://adamzahraoui.me/" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/adamzahraoui" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/adam-zahraoui-a9bb8a32a/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:adamzahraoui1337@gmail.com" }
+  ],
+  "footer": "Thanks for stopping by"
+}
