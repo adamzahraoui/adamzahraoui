@@ -7,10 +7,10 @@
 
 .tube{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:0}
 .pulse{opacity:0}
-.a0{animation:a0 10s linear infinite}@keyframes a0{0%,0.19%{opacity:0;stroke-dashoffset:1}0.2%{opacity:1;stroke-dashoffset:1}7.9%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
-.a1{animation:a1 10s linear infinite}@keyframes a1{0%,5.09%{opacity:0;stroke-dashoffset:1}5.1%{opacity:1;stroke-dashoffset:1}12%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
-.a2{animation:a2 10s linear infinite}@keyframes a2{0%,8.4%{opacity:0}12.9%,90%{opacity:1}95%,100%{opacity:0}}
-.a3{animation:a3 10s linear infinite}@keyframes a3{0%,9.39%{opacity:0;stroke-dashoffset:1}9.4%{opacity:1;stroke-dashoffset:1}15.2%,90%{opacity:1;stroke-dashoffset:0}95%,100%{opacity:0;stroke-dashoffset:1}}
+.a0{animation:a0 12.02s linear infinite}@keyframes a0{0%,0.1581%{opacity:0;stroke-dashoffset:1}0.1664%{opacity:1;stroke-dashoffset:1}6.5724%,95.8403%{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:1}}
+.a1{animation:a1 12.02s linear infinite}@keyframes a1{0%,4.2346%{opacity:0;stroke-dashoffset:1}4.2429%{opacity:1;stroke-dashoffset:1}9.9834%,95.8403%{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:1}}
+.a2{animation:a2 12.02s linear infinite}@keyframes a2{0%,6.9884%{opacity:0}10.7321%,95.8403%{opacity:1}100%{opacity:0}}
+.a3{animation:a3 12.02s linear infinite}@keyframes a3{0%,7.812%{opacity:0;stroke-dashoffset:1}7.8203%{opacity:1;stroke-dashoffset:1}12.6456%,95.8403%{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}
 </style>
 <rect x="3" y="3" width="294" height="72" rx="18" fill="var(--bg)" stroke="var(--edge)" stroke-width="2"/>

@@ -49,8 +49,8 @@ export function circle(x, y, r) {
 }
 
 export class Card {
-  constructor(title, width, height, duration, off) {
-    Object.assign(this, { title, width, height, duration, off });
+  constructor(title, width, height) {
+    Object.assign(this, { title, width, height });
     this.tubes = [];
     this.background = [];
     this.foreground = [];
@@ -59,27 +59,35 @@ export class Card {
     this.characters = { heading: new Set(), mono: new Set() };
   }
 
-  percent(time) {
-    return `${decimal(100 * time / this.duration)}%`;
-  }
-
   animate(kind, start, end, steps = 1) {
     const key = [kind, start, end, steps].join('/');
     if (this.animations.has(key)) return this.animations.get(key).name;
     const name = `a${this.animations.size}`;
-    const begin = this.percent(Math.max(0.002, start));
-    const hidden = this.percent(Math.max(0, start - 0.001));
-    const done = this.percent(end);
-    const off = `${this.off}%`;
-    const reset = this.percent(this.duration * this.off / 100 + 0.5);
-    const frames = {
-      tube: `0%,${hidden}{opacity:0;stroke-dashoffset:1}${begin}{opacity:1;stroke-dashoffset:1}${done},${off}{opacity:1;stroke-dashoffset:0}${reset},100%{opacity:0;stroke-dashoffset:1}`,
-      fade: `0%,${begin}{opacity:0}${done},${off}{opacity:1}${reset},100%{opacity:0}`,
-      type: `0%,${begin}{transform:scaleX(0);animation-timing-function:steps(${steps},end)}${done},${off}{transform:scaleX(1)}${reset},100%{transform:scaleX(0);animation-timing-function:linear}`,
-      pulse: `0%,${begin}{opacity:0}${done}{opacity:.85}${this.percent(end + 0.27)},100%{opacity:0}`,
-    };
-    this.animations.set(key, { name, css: `.${name}{animation:${name} ${this.duration}s linear infinite}@keyframes ${name}{${frames[kind]}}` });
+    this.animations.set(key, { name, kind, start, end, steps });
     return name;
+  }
+
+  animationStyles() {
+    const holdSeconds = 10;
+    const resetSeconds = 0.5;
+    const pulseFadeSeconds = 0.27;
+    const animations = [...this.animations.values()];
+    const ready = Math.max(0, ...animations.map(({ kind, end }) => end + (kind === 'pulse' ? pulseFadeSeconds : 0)));
+    const duration = decimal(ready + holdSeconds + resetSeconds);
+    const percent = time => `${decimal(100 * time / duration)}%`;
+    const off = percent(ready + holdSeconds);
+    return animations.map(({ name, kind, start, end, steps }) => {
+      const begin = percent(Math.max(0.002, start));
+      const hidden = percent(Math.max(0, start - 0.001));
+      const done = percent(end);
+      const frames = {
+        tube: `0%,${hidden}{opacity:0;stroke-dashoffset:1}${begin}{opacity:1;stroke-dashoffset:1}${done},${off}{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:1}`,
+        fade: `0%,${begin}{opacity:0}${done},${off}{opacity:1}100%{opacity:0}`,
+        type: `0%,${begin}{transform:scaleX(0);animation-timing-function:steps(${steps},end)}${done},${off}{transform:scaleX(1)}100%{transform:scaleX(0);animation-timing-function:linear}`,
+        pulse: `0%,${begin}{opacity:0}${done}{opacity:.85}${percent(end + pulseFadeSeconds)},100%{opacity:0}`,
+      };
+      return `.${name}{animation:${name} ${duration}s linear infinite}@keyframes ${name}{${frames[kind]}}`;
+    }).join('\n');
   }
 
   shell() {
@@ -159,7 +167,7 @@ export class Card {
     }));
     const filter = dark ? `<filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="${width}" height="${height}" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>` : '';
     const palette = Object.entries(colors[theme]).map(([key, value]) => `--${key}:${value}`).join(';');
-    const animations = [...this.animations.values()].map(({ css }) => css).join('\n');
+    const animations = this.animationStyles();
     const fills = this.tubes.map(tube => tube.fill ?? '').join('\n');
     const lines = this.tubes.map(tube => tube.line ?? '').join('\n');
     const cores = dark ? this.tubes.map(tube => tube.core ?? '').join('\n') : '';

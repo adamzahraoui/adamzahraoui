@@ -53,14 +53,14 @@ function dataHeading(card, title, note) {
   heading(card, title, sample ? 'Sample data' : note);
 }
 
-function wrap(value, size, width) {
+function wrap(items, size, width, separator = ' ') {
   const lines = [];
   let line = '';
-  for (const word of value.split(/\s+/)) {
-    const next = line ? `${line} ${word}` : word;
+  for (const item of items) {
+    const next = line ? `${line}${separator}${item}` : item;
     if (line && textWidth(next, size, 'mono') > width) {
       lines.push(line);
-      line = word;
+      line = item;
     } else {
       line = next;
     }
@@ -70,16 +70,22 @@ function wrap(value, size, width) {
 }
 
 function headerCard(portrait) {
-  const card = new Card(`${config.fullName} · ${config.name}. ${config.role}. ${config.location}. @${config.username}`, full, 440, 7.2, 91.7);
+  const card = new Card(`${config.fullName} · ${config.name}. ${config.role}. ${config.location}. @${config.username}`, full, 440);
   card.shell();
   const scale = Math.min(455 / portrait.width, 404 / portrait.height);
   const x = 46 + (455 - portrait.width * scale) / 2;
   const y = 19 + (404 - portrait.height * scale) / 2;
-  portrait.paths.forEach(({ path, kind }, index) => {
-    const start = 0.12 + index * 3.25 / Math.max(1, portrait.paths.length - 1);
-    card.tube(path, start, start + (kind === 'outline' ? 1.05 : 0.66), {
-      transform: `translate(${x} ${y}) scale(${scale})`, scale,
-      weight: kind === 'outline' ? 2.9 : 1.95, opacity: kind === 'outline' ? 1 : 0.88,
+  const [left, top] = portrait.origin ?? [0, 0];
+  const transform = `translate(${x} ${y}) scale(${scale}) translate(${-left} ${-top})`;
+  portrait.paths.forEach((line, index) => {
+    const outline = line.kind === 'outline';
+    const start = line.start ?? 0.12 + index * 3.25 / Math.max(1, portrait.paths.length - 1);
+    const end = line.end ?? start + (outline ? 1.05 : 0.66);
+    card.tube(line.path, start, end, {
+      transform, scale,
+      fill: line.fill,
+      weight: line.weight ?? (outline ? 2.9 : 1.95),
+      opacity: line.opacity ?? (outline ? 1 : 0.88),
     });
   });
   const name = config.name.toLocaleUpperCase('en');
@@ -97,7 +103,7 @@ function headerCard(portrait) {
 function aboutCard() {
   const entries = config.about;
   const card = new Card(`About. ${entries.map(entry => `${entry.when}: ${entry.what}`).join('. ')}`,
-    full, 109 + entries.length * 57, 6.7, 91.8);
+    full, 109 + entries.length * 57);
   heading(card, 'About');
   if (entries.length > 1) card.tube(`M56 120V${120 + (entries.length - 1) * 57}`, 0.67, 1.56, { weight: 2.25 });
   entries.forEach(({ when, what }, index) => {
@@ -115,7 +121,7 @@ function aboutCard() {
 function stackCard() {
   const stack = config.stack.slice(0, 16);
   const card = new Card(`Stack. ${stack.map(([name]) => name).join(', ')}`,
-    full, 114 + Math.ceil(stack.length / 8) * 126, 13, 86);
+    full, 114 + Math.ceil(stack.length / 8) * 126);
   heading(card, 'Stack', `${stack.length} tools I reach for`);
   stack.forEach(([name, slug], index) => {
     const x = 36 + (index % 8) * 152;
@@ -137,7 +143,7 @@ function statsCard() {
     ['Stars', stats.stars], ['Repos', stats.repos], ['Followers', stats.followers],
   ];
   const card = new Card(`GitHub stats. ${sample ? 'Sample data. ' : ''}${metrics.map(([label, value]) => `${label} ${number(value)}`).join(', ')}. Commits, PRs and issues cover the past year.`,
-    half, 366, 11, 84);
+    half, 366);
   dataHeading(card, 'GitHub Stats', '@' + config.username);
   card.background.push('<path d="M36 208H594M219 93V319M411 93V319" fill="none" stroke="var(--faint)" stroke-width="1.4"/>');
   metrics.forEach(([label, value], index) => {
@@ -155,7 +161,7 @@ function languagesCard() {
   const shares = languageShares(activity.languages);
   const percentage = (share) => share < 0.001 ? '<0.1%' : `${(share * 100).toFixed(1)}%`;
   const card = new Card(`Languages by bytes in owned public repositories, excluding forks. ${sample ? 'Sample data. ' : ''}${shares.map(({ language, share }) => `${language} ${percentage(share)}`).join(', ')}`,
-    half, 366, 12, 85);
+    half, 366);
   dataHeading(card, 'Languages', 'Public repo bytes');
   if (!shares.length) card.write('No public language data', 36, 124, { color: 'muted' });
   shares.forEach(({ language, share }, index) => {
@@ -179,7 +185,7 @@ function streakDates(streak) {
 function contributionsCard() {
   const { current, longest } = calendarStreaks(calendar);
   const card = new Card(`Contributions. ${sample ? 'Sample data. ' : ''}${number(calendar.totalContributions)} over the past year. Current streak ${current.count} days, ${streakDates(current)}. Longest streak ${longest.count} days, ${streakDates(longest)}.`,
-    full, 341, 13, 78);
+    full, 341);
   dataHeading(card, 'Contributions', 'Past year');
   const gridX = 81;
   const cell = Math.min(16, 852 / Math.max(1, calendar.weeks.length));
@@ -249,25 +255,51 @@ function contributionsCard() {
   return card;
 }
 
-function projectCard(project) {
-  const { name, description, language } = project;
-  const card = new Card(`${name}. ${description} Main language: ${language}.`, half, 184, 10, 90);
+function projectCard({ name, description, language, role, status, stack = [], featured }) {
+  const width = featured ? full : half;
+  const contentWidth = featured ? width - 76 : 550;
+  const descriptionSize = featured ? 22 : 19;
+  const stackSize = 20;
+  const lines = wrap(description.split(/\s+/), descriptionSize, contentWidth);
+  const stackLines = wrap(stack, stackSize, contentWidth, ' · ');
+  const metadataY = featured ? 91 + lines.length * 28 + 7 : 156;
+  const stackY = metadataY + 49;
+  const height = stackLines.length ? stackY + (stackLines.length - 1) * 25 + 28 : metadataY + 28;
+  const details = [
+    `Main language: ${language}.`,
+    role && `Role: ${role}.`,
+    status && `Status: ${status}.`,
+    stack.length && `Tech stack: ${stack.join(', ')}.`,
+  ].filter(Boolean).join(' ');
+  const card = new Card(`${name}. ${description} ${details}`, width, height);
   card.shell();
   icon(card, 'repo', 36, 29, 29, 0.52, 1.20);
-  icon(card, 'arrow', 565, 31, 25, 0.68, 1.28);
-  card.write(name, 80, 52, { style: 'heading', size: 30, start: 0.83, end: 1.30, maxWidth: 460 });
-  const lines = wrap(description, 19, 550);
-  lines.slice(0, 2).forEach((line, index) => {
-    const visible = index === 1 && lines.length > 2 ? `${line.trimEnd()}…` : line;
-    card.write(visible, 36, 91 + index * 25, { size: 19, start: 1.24 + index * 0.18, end: 1.63 + index * 0.18, maxWidth: 550 });
+  icon(card, 'arrow', width - 65, 31, 25, 0.68, 1.28);
+  card.write(name, 80, 52, { style: 'heading', size: featured ? 34 : 30, start: 0.83, end: 1.30, maxWidth: width - 170 });
+  const visibleLines = featured ? lines : lines.slice(0, 2);
+  visibleLines.forEach((line, index) => {
+    const visible = index === visibleLines.length - 1 && visibleLines.length < lines.length ? `${line.trimEnd()}…` : line;
+    card.write(visible, 36, 91 + index * (featured ? 28 : 25), {
+      size: descriptionSize, start: 1.24 + index * 0.18, end: 1.63 + index * 0.18, maxWidth: contentWidth,
+    });
   });
-  card.tube(circle(43, 150, 5), 1.66, 2.12, { weight: 1.55 });
-  card.write(language, 59, 156, { size: 17, color: 'muted', start: 1.78, end: 2.13 });
+  card.tube(circle(43, metadataY - 6, 5), 1.66, 2.12, { weight: 1.55 });
+  card.write([language, role, status].filter(Boolean).join(' · '), 59, metadataY, {
+    size: featured ? 19 : 17, color: 'muted', start: 1.78, end: 2.13, maxWidth: width - 96,
+  });
+  if (stackLines.length) {
+    card.tube(`M36 ${metadataY + 21}H${width - 36}`, 1.88, 2.3, { weight: 1.35 });
+    stackLines.forEach((line, index) => {
+      card.write(line, 36, stackY + index * 25, {
+        size: stackSize, color: 'muted', start: 2.08 + index * 0.16, end: 2.49 + index * 0.16, maxWidth: contentWidth,
+      });
+    });
+  }
   return card;
 }
 
 function linkCard({ name, icon: key }) {
-  const card = new Card(name, 300, 78, 10, 90);
+  const card = new Card(name, 300, 78);
   card.shell();
   icon(card, key, 24, 24, 29, 0.51, 1.2);
   card.write(name, 66, 49, { style: 'heading', size: 27, start: 0.84, end: 1.29, maxWidth: 168 });
@@ -277,7 +309,7 @@ function linkCard({ name, icon: key }) {
 
 function footerCard() {
   const updated = `Lit up ${formatDay(date, true)}. It refreshes every day.`;
-  const card = new Card(`${config.footer}. ${updated}`, full, 162, 10, 88);
+  const card = new Card(`${config.footer}. ${updated}`, full, 162);
   card.shell();
   card.tube('M53 77H262M1018 77H1227', 0.52, 1.28, { weight: 1.55 });
   card.letters(config.footer.toLocaleUpperCase('en'), 640, 94, {
@@ -287,11 +319,15 @@ function footerCard() {
   return card;
 }
 
-const portrait = await tracePortrait(fileURLToPath(new URL(config.portrait, import.meta.url)));
-const projectsHeading = new Card('Selected projects', full, 93, 10, 90);
+const portraitSource = new URL(config.portrait, import.meta.url);
+const portrait = portraitSource.pathname.endsWith('.json')
+  ? JSON.parse(await readFile(portraitSource, 'utf8'))
+  : await tracePortrait(fileURLToPath(portraitSource));
+const projectsHeading = new Card('Selected projects', full, 93);
 heading(projectsHeading, 'Projects', 'Selected repositories');
 const block = (id, card, width = 100, url) => ({ id, card, width, url });
-const projects = config.projects.map((project, index) => block(`project-${index + 1}`, projectCard(project), 49, project.url));
+const projects = config.projects.map((project, index) =>
+  block(`project-${index + 1}`, projectCard(project), project.featured ? 100 : 49, project.url));
 const links = config.links.map((link, index) => block(`link-${index + 1}`, linkCard(link), 23, link.url));
 const rows = [
   [block('header', headerCard(portrait))],
@@ -301,7 +337,11 @@ const rows = [
   [block('contributions', contributionsCard())],
   [block('projects', projectsHeading)],
 ];
-for (let index = 0; index < projects.length; index += 2) rows.push(projects.slice(index, index + 2));
+for (const project of projects) {
+  const previous = rows.at(-1);
+  if (project.width === 49 && previous.length === 1 && previous[0].width === 49) previous.push(project);
+  else rows.push([project]);
+}
 rows.push(links, [block('footer', footerCard())]);
 
 await mkdir(cardDirectory, { recursive: true });

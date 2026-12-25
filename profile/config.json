@@ -4,8 +4,9 @@
   "fullName": "Adam Zahraoui",
   "role": "Full Stack & DevOps Student",
   "location": "Morocco",
-  "portrait": "portrait.jpg",
+  "portrait": "portrait.paths.json",
   "about": [
+    { "when": "Dec 2026", "what": "Completed TalentFit, my final Common Core project at 1337 School." },
     { "when": "Now", "what": "Building Zahraoui Cover, an insurance platform for Morocco" },
     { "when": "Now", "what": "Building Akidoro, a privacy-first focus timer and workspace" },
     { "when": "School", "what": "Studying at 1337 School (UM6P), part of the 42 Network" },
@@ -19,6 +20,16 @@
     ["Docker", "docker"], ["NGINX", "nginx"], ["Git", "git"], ["Tailwind CSS", "tailwindcss"]
   ],
   "projects": [
+    {
+      "name": "TalentFit",
+      "url": "https://github.com/adamzahraoui/Talentfit",
+      "description": "An AI-powered interview preparation platform featuring technical practice, real-time messaging, personalized dashboards and intelligent feedback.",
+      "language": "TypeScript",
+      "role": "Frontend Developer",
+      "status": "Completed",
+      "stack": ["React", "TypeScript", "Vite", "Tailwind CSS", "Express", "Prisma", "PostgreSQL", "Redis", "WebSockets", "Docker", "AI integration"],
+      "featured": true
+    },
     { "name": "Zahraoui Cover", "url": "https://github.com/adamzahraoui/zahraoui-cover", "description": "An insurance catalogue and quote flow, with a back office for agencies in Morocco.", "language": "TypeScript" },
     { "name": "Akidoro", "url": "https://github.com/adamzahraoui/Akidoro", "description": "A privacy-first focus timer with notes, tasks and whiteboards stored in your browser.", "language": "TypeScript" },
     { "name": "Inception", "url": "https://github.com/adamzahraoui/42-Inception", "description": "A WordPress stack with NGINX, PHP-FPM and MariaDB, managed through Docker Compose.", "language": "Dockerfile" },

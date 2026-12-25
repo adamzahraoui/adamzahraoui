@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" width="100%" alt="About. Now: Building Zahraoui Cover, an insurance platform for Morocco. Now: Building Akidoro, a privacy-first focus timer and workspace. School: Studying at 1337 School (UM6P), part of the 42 Network. Earlier: Built a Unix shell and a raycasting engine in C"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" width="100%" alt="About. Dec 2026: Completed TalentFit, my final Common Core project at 1337 School.. Now: Building Zahraoui Cover, an insurance platform for Morocco. Now: Building Akidoro, a privacy-first focus timer and workspace. School: Studying at 1337 School (UM6P), part of the 42 Network. Earlier: Built a Unix shell and a raycasting engine in C"></picture>
 </p>
 
 <p align="center">
@@ -26,13 +26,17 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/adamzahraoui/zahraoui-cover"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" width="49%" alt="Zahraoui Cover. An insurance catalogue and quote flow, with a back office for agencies in Morocco. Main language: TypeScript."></picture></a>
-<a href="https://github.com/adamzahraoui/Akidoro"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" width="49%" alt="Akidoro. A privacy-first focus timer with notes, tasks and whiteboards stored in your browser. Main language: TypeScript."></picture></a>
+<a href="https://github.com/adamzahraoui/Talentfit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" width="100%" alt="TalentFit. An AI-powered interview preparation platform featuring technical practice, real-time messaging, personalized dashboards and intelligent feedback. Main language: TypeScript. Role: Frontend Developer. Status: Completed. Tech stack: React, TypeScript, Vite, Tailwind CSS, Express, Prisma, PostgreSQL, Redis, WebSockets, Docker, AI integration."></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/adamzahraoui/42-Inception"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" width="49%" alt="Inception. A WordPress stack with NGINX, PHP-FPM and MariaDB, managed through Docker Compose. Main language: Dockerfile."></picture></a>
-<a href="https://github.com/adamzahraoui/42-cub3d"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-dark.svg" width="49%" alt="Cub3D. A small 3D raycasting engine written in C with MiniLibX. Main language: C."></picture></a>
+<a href="https://github.com/adamzahraoui/zahraoui-cover"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" width="49%" alt="Zahraoui Cover. An insurance catalogue and quote flow, with a back office for agencies in Morocco. Main language: TypeScript."></picture></a>
+<a href="https://github.com/adamzahraoui/Akidoro"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" width="49%" alt="Akidoro. A privacy-first focus timer with notes, tasks and whiteboards stored in your browser. Main language: TypeScript."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/adamzahraoui/42-Inception"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-dark.svg" width="49%" alt="Inception. A WordPress stack with NGINX, PHP-FPM and MariaDB, managed through Docker Compose. Main language: Dockerfile."></picture></a>
+<a href="https://github.com/adamzahraoui/42-cub3d"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-5-light.svg"><img src="profile/cards/project-5-dark.svg" width="49%" alt="Cub3D. A small 3D raycasting engine written in C with MiniLibX. Main language: C."></picture></a>
 </p>
 
 <p align="center">
