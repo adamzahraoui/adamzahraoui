@@ -14,7 +14,7 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats. Commits 447, PRs 45, Issues 3, Stars 32, Repos 22, Followers 71. Commits, PRs and issues cover the past year."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by bytes in owned public repositories, excluding forks. TypeScript 54.9%, C 32.2%, JavaScript 4.6%, PLpgSQL 2.4%, HTML 1.3%, Other 4.6%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by bytes in owned public repositories, excluding forks. TypeScript 54.9%, C 32.1%, JavaScript 4.7%, PLpgSQL 2.4%, HTML 1.3%, Other 4.6%"></picture>
 </p>
 
 <p align="center">
@@ -47,5 +47,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="Thanks for stopping by. Lit up Dec 25, 2026. It refreshes every day."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="Thanks for stopping by. Lit up Dec 26, 2026. It refreshes every day."></picture>
 </p>
