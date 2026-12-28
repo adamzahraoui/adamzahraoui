@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats. Commits 501, PRs 49, Issues 3, Stars 32, Repos 22, Followers 71. Commits, PRs and issues cover the past year."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by bytes in owned public repositories, excluding forks. TypeScript 56.2%, C 29.8%, JavaScript 4.4%, CSS 3.1%, PLpgSQL 2.2%, Other 4.2%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats. Commits 515, PRs 51, Issues 3, Stars 32, Repos 22, Followers 71. Commits, PRs and issues cover the past year."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by bytes in owned public repositories, excluding forks. TypeScript 56.0%, C 29.7%, JavaScript 4.8%, CSS 3.1%, PLpgSQL 2.2%, Other 4.2%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img src="profile/cards/contributions-dark.svg" width="100%" alt="Contributions. 642 over the past year. Current streak 4 days, Dec 24 – Dec 27. Longest streak 17 days, Dec 6 – Dec 22."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img src="profile/cards/contributions-dark.svg" width="100%" alt="Contributions. 665 over the past year. Current streak 5 days, Dec 24 – Dec 28. Longest streak 17 days, Dec 6 – Dec 22."></picture>
 </p>
 
 <p align="center">
@@ -47,5 +47,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="Thanks for stopping by. Lit up Dec 27, 2026. It refreshes every day."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="Thanks for stopping by. Lit up Dec 28, 2026. It refreshes every day."></picture>
 </p>
