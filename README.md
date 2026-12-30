@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img src="profile/cards/contributions-dark.svg" width="100%" alt="Contributions. 859 over the past year. Current streak 6 days, Dec 24 – Dec 29. Longest streak 17 days, Dec 6 – Dec 22."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img src="profile/cards/contributions-dark.svg" width="100%" alt="Contributions. 863 over the past year. Current streak 6 days, Dec 24 – Dec 29. Longest streak 17 days, Dec 6 – Dec 22."></picture>
 </p>
 
 <p align="center">
@@ -47,5 +47,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="Thanks for stopping by. Lit up Dec 29, 2026. It refreshes every day."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="Thanks for stopping by. Lit up Dec 30, 2026. It refreshes every day."></picture>
 </p>
